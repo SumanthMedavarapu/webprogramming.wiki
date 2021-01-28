@@ -28,28 +28,28 @@
 
 ![](https://github.com/SumanthMedavarapu/webprogramming/blob/master/Spring2021-Web/ICP2/Documentation/2.JPG)
 
-##**OUTPUT**
+## **OUTPUT**
 
 ![](https://github.com/SumanthMedavarapu/webprogramming/blob/master/Spring2021-Web/ICP2/Documentation/3.JPG)
 
 
 ![](https://github.com/SumanthMedavarapu/webprogramming/blob/master/Spring2021-Web/ICP2/Documentation/4.JPG)
 
-##**CSS Task2**
+## **CSS Task2**
 
 .Download the Source Code and run the starter code given in the'Inclass'folder with WebStorm2
 
 .As shown in ImageI, add the notifications icon and your image in the corner of the page and the recently opened tabs below the search bars of Google.
 
-##**CODE**
+## **CODE**
 
 ![](https://github.com/SumanthMedavarapu/webprogramming/blob/master/Spring2021-Web/ICP2/Documentation/5.JPG)
 
-##**OUTPUT**
+## **OUTPUT**
 
 ![](https://github.com/SumanthMedavarapu/webprogramming/blob/master/Spring2021-Web/ICP2/Documentation/6.JPG)
 
-##**Task 3**
+## **Task 3**
 
 .As shown in the Image II, create a 'cube-shaped color grid' using HTML <div>, <span> elements and CSS elements
 
@@ -60,10 +60,10 @@
 •No mandatory of colors (you can choose colors you like)
 
 
-##**CODE**
+## **CODE**
 
 ![](https://github.com/SumanthMedavarapu/webprogramming/blob/master/Spring2021-Web/ICP2/Documentation/7.JPG)
 
-##**OUTPUT**
+## **OUTPUT**
 
 ![](https://github.com/SumanthMedavarapu/webprogramming/blob/master/Spring2021-Web/ICP2/Documentation/8.JPG)
