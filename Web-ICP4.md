@@ -1,5 +1,14 @@
+Task 1 : Hover Image
+
+When the user hovers on the image using onmouseover and onmouseout  , it should change the background of the empty frame with relevant images and text and if user hovers out it should display default text and image
+
+
+
+2.here Web page is designed using the html and CSS.
+
 ![](https://github.com/SumanthMedavarapu/webprogramming/blob/master/Spring2021-Web/ICP4/Documentation/1.JPG)
 
+Code for hover image using java script.
 
 ![](https://github.com/SumanthMedavarapu/webprogramming/blob/master/Spring2021-Web/ICP4/Documentation/2.JPG)
 
@@ -7,7 +16,13 @@
 ![](https://github.com/SumanthMedavarapu/webprogramming/blob/master/Spring2021-Web/ICP4/Documentation/3.JPG)
 
 
+The output of hover image is shown below
+
+
 ![](https://github.com/SumanthMedavarapu/webprogramming/blob/master/Spring2021-Web/ICP4/Documentation/4.JPG)
+
+
+if we move mouse over the image it should change background of empty frame with the hover image and text
 
 
 ![](https://github.com/SumanthMedavarapu/webprogramming/blob/master/Spring2021-Web/ICP4/Documentation/5.JPG)
