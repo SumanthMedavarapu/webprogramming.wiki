@@ -19,6 +19,7 @@ v.When clicked on the 'GO TO ORDER' button, the screen should navigate back to t
 vi.When clicked on the 'ORDER' button, the option to send an email with the summary of the order should be displayed as follows
 
 Implemented all the above mentioned steps and code is shown below
+
 **CODE:**
 
 ![](https://github.com/SumanthMedavarapu/webprogramming/blob/master/Spring2021-Web/Mobile%20ICP2/Documentation/1.PNG)
