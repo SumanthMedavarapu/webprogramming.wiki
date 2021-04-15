@@ -11,9 +11,13 @@ Google Map API
 
 
 Update the given source code provided by the instructor or lesson
+
 Modify the class LocationActivity to display the user's current location (Hint: Use location service and Geocoder classes)
+
 Modify the class CameraActivity to capture the image
+
 Modify the class AudioRecordingActivity to prompt permission and record audio
+
 Modify the class StorageActivity to store and display inputs
 
 
